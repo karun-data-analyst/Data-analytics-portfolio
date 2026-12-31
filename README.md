@@ -104,3 +104,26 @@ Analyze workforce demographics, hiring trends, performance ratings, and employee
 ### 📸 Dashboard Preview
 
 <img width="1600" height="884" alt="image" src="https://github.com/user-attachments/assets/f10a39d5-a3cb-413d-a490-b8c959b9b5a5" />
+
+
+---
+
+## 📈 Project 3: Finance Performance Dashboard (Excel)
+
+### 🎯 Business Objective
+Analyze financial performance across multiple years, countries, and business segments to evaluate overall revenue, profit margins, and cost efficiency for data-driven decision-making.
+
+### 📊 Executive KPI Summary & Highlights
+* **Interactive Slicers:** Built dynamic filters for **Year, Country, and Segment** to drill down into financial metrics seamlessly.
+* **Clean Executive UI:** Designed a presentation-ready dashboard in Excel by hiding gridlines, headings, and formula bars.
+* **Comprehensive Tracking:** Visualized total sales, gross profit, and segment-wise financial trends using dynamic Pivot Tables and charts.
+
+### 🛠️ Technical Stack & Features
+* **Microsoft Excel:** Data cleaning, Pivot Tables, Pivot Charts, custom KPI cards, and interactive slicers.
+
+### 📁 Repository Files & Live Preview
+* **[Download Excel File (`Finance dashboard.xlsx`)](./Finance%20dashboard.xlsx)**
+
+### 🖼️ Dashboard preview 
+<img width="943" height="494" alt="Screenshot 2026-12-31 194107" src="https://github.com/user-attachments/assets/58475f08-b3f2-4ba7-b6cd-fd10324dbb9c" />
+
